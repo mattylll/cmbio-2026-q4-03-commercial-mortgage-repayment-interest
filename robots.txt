@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbio-2026-q4-03-commercial-mortgage-repayment-interest/sitemap.xml
